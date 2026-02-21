@@ -1,0 +1,31 @@
+body{
+    background-color: blue;
+}
+header{
+    background-color: blanchedalmond;
+    border-radius: 10px;
+}
+img{
+    border-radius: 15px;
+    box-shadow: 2px 5px 30px black;
+}
+nav{
+    background-color: blanchedalmond;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+    color: green;
+}
+img:hover{
+    position: relative;
+    top: 15px;
+    left: 10px;
+}
+.A{
+    background-color: blanchedalmond;
+    border-radius: 5px;
+}
+.A:hover{
+    color:darkred;
+}
